@@ -20,8 +20,8 @@ data/       taruh dataset di sini (TIDAK di-commit)     results/   hasil evaluas
 conda activate ai
 pip install -r requirements.txt
 copy .env.example .env      # opsional: ganti model ASR
-python -m unittest discover -s tests -t . -v      # semua tes harus OK
-node tests/pose_test.js && node tests/js_test.js  # (opsional, perlu Node.js) tes sisi browser
+python -m unittest discover -s tests -t . -v    
+node tests/pose_test.js && node tests/js_test.js 
 ```
 
 ## 1. Unduh Common Voice Indonesia
@@ -112,7 +112,7 @@ Centang **Gunakan kamera** lalu **Mulai rekam**. Browser meminta izin kamera + m
   `app/static/models/`; halaman akan memakainya lebih dulu. Skrip CDN tetap perlu internet.
 - Video rekaman bisa diputar ulang di halaman untuk Anda tonton sendiri (tersimpan hanya di memori browser).
 
-## Batasan (jujur)
+## Batasan
 - **Kontak kamera hanyalah proksi arah kepala, bukan pelacakan pandangan mata.** Asumsinya Anda
   presentasi menghadap kamera (mis. presentasi online). Pada presentasi tatap muka yang menghadap
   layar/audiens, skor komponen ini tidak bermakna - matikan kamera atau abaikan komponennya.
