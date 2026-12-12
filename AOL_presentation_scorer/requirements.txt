@@ -1,0 +1,7 @@
+# Aplikasi + evaluasi (CPU cukup)
+flask
+flask-socketio
+simple-websocket
+numpy
+python-dotenv
+matplotlib
